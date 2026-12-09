@@ -66,6 +66,7 @@ export function Turnstile({
       try {
         const turnstile = await loadTurnstile();
         if (active && ref.current) {
+          // oxlint-disable-next-line react/immutability -- effect-local handle, read only by this effect's cleanup
           widgetId = turnstile.render(ref.current, {
             sitekey: siteKey,
             theme: "light",

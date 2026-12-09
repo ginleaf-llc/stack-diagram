@@ -1,5 +1,7 @@
 overrides:
-  vite@*: npm:@voidzero-dev/vite-plus-core@1.4.0
+  vite@*: npm:@voidzero-dev/vite-plus-core@1.5.1
+  "@cf-wasm/satori>satori": 0.33.5
+  "@esbuild-kit/core-utils>esbuild": 0.25.12
 
 peerDependencyRules:
   allowAny:

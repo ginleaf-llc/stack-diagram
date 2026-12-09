@@ -42,6 +42,7 @@ export function useSession() {
     const subscribe = async () => {
       const auth = await loadClient();
       if (active) {
+        // oxlint-disable-next-line react/immutability -- effect-local handle, read only by this effect's cleanup
         unsubscribe = auth.useSession.subscribe(({ data, isPending }) =>
           setState({
             user: data ? { name: data.user.name, image: data.user.image ?? null } : null,
