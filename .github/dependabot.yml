@@ -1,0 +1,29 @@
+# 安全のための更新（security updates）だけを、エコシステムごとに1つの PR にまとめる。
+# 版上げだけの PR は出さない（open-pull-requests-limit: 0。security updates はこの上限を受けない）。
+# リポ側で Dependabot alerts と「Dependabot security updates」を有効にしておく。
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories: ["**/*"]
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+  - package-ecosystem: "github-actions"
+    directories: ["/"]
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
