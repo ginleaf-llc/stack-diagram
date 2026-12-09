@@ -1,6 +1,8 @@
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@1.5.1
   "@esbuild-kit/core-utils>esbuild": 0.25.12
+  "ws@>=8.0.0 <8.23.0": 8.23.1
+  "typed-css-modules>glob": 14.0.7
 
 peerDependencyRules:
   allowAny:
