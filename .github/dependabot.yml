@@ -3,18 +3,6 @@
 # リポ側で Dependabot alerts と「Dependabot security updates」を有効にしておく。
 version: 2
 updates:
-  - package-ecosystem: "npm"
-    directories: ["/site"]
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "09:00"
-      timezone: "Asia/Tokyo"
-    open-pull-requests-limit: 0
-    groups:
-      security:
-        applies-to: security-updates
-        patterns: ["*"]
   - package-ecosystem: "github-actions"
     directories: ["/"]
     schedule:
